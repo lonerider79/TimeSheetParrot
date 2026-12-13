@@ -128,6 +128,8 @@
   "settings.timeFormatHint": "ড্যাশবোর্ড ও সময়ের এন্ট্রির ইতিহাসে সময়সীমা কীভাবে দেখানো হবে তা বেছে নিন।",
   "settings.decimalHours": "দশমিক ঘণ্টা (2.50 ঘণ্টা)",
   "settings.hoursMinutesSeconds": "ঘণ্টা, মিনিট ও সেকেন্ড (02:30:00)",
+  "settings.xlexportTheme": "রপ্তানির থিমের রং",
+  "settings.xlexportThemeHint": "এক্সেল এক্সপোর্ট ফাইলের জন্য রং বেছে নিন।",
   "settings.minimizeTray": "সিস্টেম ট্রেতে ছোট করুন",
   "settings.minimizeTrayHint": "উইন্ডো বন্ধ করলেও Timesheet Parrot সিস্টেম ট্রেতে চালু রাখুন।",
   "settings.startWindows": "Windows-এর সঙ্গে চালু করুন",

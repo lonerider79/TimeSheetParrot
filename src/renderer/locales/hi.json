@@ -128,6 +128,8 @@
   "settings.timeFormatHint": "चुनें कि डैशबोर्ड और समय प्रविष्टियों के इतिहास में अवधि कैसे दिखाई जाए।",
   "settings.decimalHours": "दशमलव घंटे (2.50 घंटे)",
   "settings.hoursMinutesSeconds": "घंटे, मिनट और सेकंड (02:30:00)",
+  "settings.xlexportTheme": "निर्यात थीम का रंग",
+  "settings.xlexportThemeHint": "निर्यात की गई Excel फ़ाइल के लिए रंग चुनें।",
   "settings.minimizeTray": "सिस्टम ट्रे में छोटा करें",
   "settings.minimizeTrayHint": "विंडो बंद करने पर Timesheet Parrot को सिस्टम ट्रे में चालू रखें।",
   "settings.startWindows": "Windows के साथ शुरू करें",

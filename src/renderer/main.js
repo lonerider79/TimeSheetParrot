@@ -791,7 +791,10 @@ async function exportDashboardTimesheet() {
     startIso: range.start.toISOString(),
     endIso: range.end.toISOString(),
   })
-
+  const xlheaderColor = await api.settings.get({
+    key: 'xlThemeColor',
+    fallback: '0891B2',
+  })
   const filteredEntries = entries.filter(entryMatchesFilters)
   const detailRows = filteredEntries.map((entry) => ({
     date: new Intl.DateTimeFormat(locale).format(new Date(entry.started_at)),
@@ -876,7 +879,7 @@ async function exportDashboardTimesheet() {
     timeFormat: timeDisplayFormat,
     locale,
   }
-
+  console.log("Export here")
   const result = await api.timesheet.export({
     rows: detailRows,
     weeklyRows,
@@ -884,6 +887,7 @@ async function exportDashboardTimesheet() {
     rangeLabel: range.label,
     labels,
     defaultPath: `Timesheet-Parrot-${range.label.replace(/[^a-zA-Z0-9_-]+/g, '-')}.xlsx`,
+    headerColor:xlheaderColor
   })
 
   if (result?.filePath) {
@@ -1590,14 +1594,24 @@ async function renderPreferenceSettings(container) {
       key: 'timeDisplayFormat',
       value: timeDisplayFormat,
     })
+
+
     await renderPreferenceSettings(container)
   }
-
-  const [minimizeToTray, startWithWindows] = await Promise.all([
+    const xlThemeColor = document.getElementById('preference-export-theme-color');
+    xlThemeColor.addEventListener('change', async (event) => {
+      const cval = (event.target.value).trim() === '' ? '0891B2' : (event.target.value).trim().slice(1);
+      await api.settings.set({
+      key: 'xlThemeColor',
+      value: cval,
+      })
+    });
+  const [minimizeToTray, startWithWindows, xlTheme] = await Promise.all([
     api.settings.get({ key: 'minimizeToTray', fallback: true }),
     api.settings.get({ key: 'startWithWindows', fallback: false }),
+    api.settings.get({ key: 'xlThemeColor', fallback: '0891B2' }),
   ])
-
+  container.querySelector('#preference-export-theme-color').value = "#" + xlTheme
   const booleanPreferences = [
     ['#preference-minimize-to-tray', 'minimizeToTray', minimizeToTray],
     ['#preference-start-with-windows', 'startWithWindows', startWithWindows],

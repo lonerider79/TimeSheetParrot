@@ -128,6 +128,8 @@
   "settings.timeFormatHint": "Piliin kung paano ipapakita ang tagal sa dashboard at sa kasaysayan ng mga tala ng oras.",
   "settings.decimalHours": "Desimal na oras (2.50 oras)",
   "settings.hoursMinutesSeconds": "Oras, minuto at segundo (02:30:00)",
+  "settings.xlexportTheme": "Kulay ng tema sa pag-export",
+  "settings.xlexportThemeHint": "Piliin ang kulay para sa ie-export na Excel file.",
   "settings.minimizeTray": "I-minimize sa system tray",
   "settings.minimizeTrayHint": "Panatilihing tumatakbo ang Timesheet Parrot sa system tray kapag isinara ang window.",
   "settings.startWindows": "Simulan kasama ng Windows",

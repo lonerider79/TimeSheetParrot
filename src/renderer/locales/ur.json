@@ -128,6 +128,8 @@
   "settings.timeFormatHint": "منتخب کریں کہ ڈیش بورڈ اور وقت کے اندراجات کی تاریخ میں دورانیے کیسے دکھائے جائیں۔",
   "settings.decimalHours": "اعشاری گھنٹے (2.50 گھنٹے)",
   "settings.hoursMinutesSeconds": "گھنٹے، منٹ اور سیکنڈ (02:30:00)",
+  "settings.xlexportTheme": "ایکسپورٹ تھیم کا رنگ",
+  "settings.xlexportThemeHint": "ایکسپورٹ کی جانے والی Excel فائل کے لیے رنگ منتخب کریں۔",
   "settings.minimizeTray": "سسٹم ٹرے میں چھوٹا کریں",
   "settings.minimizeTrayHint": "ونڈو بند ہونے پر Timesheet Parrot کو سسٹم ٹرے میں چلتا رکھیں۔",
   "settings.startWindows": "Windows کے ساتھ شروع کریں",

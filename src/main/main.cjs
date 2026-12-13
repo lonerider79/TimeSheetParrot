@@ -672,7 +672,9 @@ function setupIpc() {
     }    
   })
 
-  ipcMain.handle('timesheet:export', async (_, payload) => {
+  ipcMain.handle('timesheet:export', async (event, payload) => {
+//   const msg = JSON.stringify({ payload });
+//  event.sender.executeJavaScript(`console.log('[main]', ${msg})`);  
     const result = await dialog.showSaveDialog(mainWindow, {
       title: translate('export.dialogTitle'),
       defaultPath: payload.defaultPath,
@@ -687,7 +689,7 @@ function setupIpc() {
     if (result.canceled || !result.filePath) {
       return { canceled: true }
     }
-
+  
     return exportTimesheet(result.filePath, payload)
   })
 }

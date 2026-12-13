@@ -128,6 +128,8 @@
   "settings.timeFormatHint": "اختر طريقة عرض المدد في لوحة المعلومات وسجل إدخالات الوقت.",
   "settings.decimalHours": "ساعات عشرية (2.50 ساعة)",
   "settings.hoursMinutesSeconds": "ساعات ودقائق وثوانٍ (02:30:00)",
+  "settings.xlexportTheme": "لون سمة التصدير",
+  "settings.xlexportThemeHint": "اختر اللون لملف Excel المُصدَّر.",
   "settings.minimizeTray": "تصغير إلى علبة النظام",
   "settings.minimizeTrayHint": "إبقاء Timesheet Parrot قيد التشغيل في علبة النظام عند إغلاق النافذة.",
   "settings.startWindows": "التشغيل مع Windows",

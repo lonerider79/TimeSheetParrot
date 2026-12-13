@@ -128,6 +128,8 @@
   "settings.timeFormatHint": "בחירת אופן הצגת משכי הזמן בלוח הבקרה ובהיסטוריית רישומי הזמן.",
   "settings.decimalHours": "שעות עשרוניות (2.50 שעות)",
   "settings.hoursMinutesSeconds": "שעות, דקות ושניות (02:30:00)",
+  "settings.xlexportTheme": "צבע ערכת הנושא לייצוא",
+  "settings.xlexportThemeHint": "בחירת הצבע לקובץ Excel המיוצא.",
   "settings.minimizeTray": "מזעור למגש המערכת",
   "settings.minimizeTrayHint": "השארת Timesheet Parrot פעיל במגש המערכת לאחר סגירת החלון.",
   "settings.startWindows": "הפעלה עם Windows",

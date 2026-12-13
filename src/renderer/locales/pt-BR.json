@@ -128,6 +128,8 @@
   "settings.timeFormatHint": "Escolha como exibir as durações no painel e no histórico de registros de tempo.",
   "settings.decimalHours": "Horas decimais (2,50 h)",
   "settings.hoursMinutesSeconds": "Horas, minutos e segundos (02:30:00)",
+  "settings.xlexportTheme": "Cor do tema da exportação",
+  "settings.xlexportThemeHint": "Escolha a cor do arquivo Excel exportado.",
   "settings.minimizeTray": "Minimizar para a bandeja",
   "settings.minimizeTrayHint": "Manter o Timesheet Parrot em execução na bandeja do sistema ao fechar a janela.",
   "settings.startWindows": "Iniciar com o Windows",

@@ -1,9 +1,9 @@
 // ExcelJS export. The renderer sends localized labels and dashboard-calculated rows.
 const ExcelJS = require('exceljs')
 
-function styleHeader(row) {
+function styleHeader(row, headerColor) {
   row.font = { bold: true, color: { argb: 'FFFFFFFF' } }
-  row.fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FF0891B2' } }
+  row.fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FF' + headerColor } }
   row.alignment = { vertical: 'middle', wrapText: true }
 }
 
@@ -45,7 +45,7 @@ async function exportTimesheet(filePath, payload) {
       const day = new Date(iso)
       return `${new Intl.DateTimeFormat(labels.locale || 'en', { weekday: 'short' }).format(day)}\n${day.toLocaleDateString(labels.locale || 'en')}`
     }), labels.weeklyTotal || labels.total, ''])
-    styleHeader(header)
+    styleHeader(header, payload.headerColor)
     for (const row of rowsForWeek) {
       worksheet.addRow([row.name, ...row.days.map((seconds) => durationValue(seconds, labels.timeFormat)), durationValue(row.seconds, labels.timeFormat), ''])
     }
@@ -64,7 +64,7 @@ async function exportTimesheet(filePath, payload) {
   const billingTitle = worksheet.addRow([labels.billingSummary || labels.amount])
   billingTitle.font = { bold: true, size: 13 }
   const billingHeader = worksheet.addRow([labels.group, labels.billable, labels.currencyCode, labels.currencySymbol, labels.rate, labels.hours, labels.amount])
-  styleHeader(billingHeader)
+  styleHeader(billingHeader, payload.headerColor)
   for (const item of billingRows) {
     const billRow = worksheet.addRow([item.name, item.billable ? labels.yes : labels.no, item.currency, item.currencySymbol, item.rate, durationValue(item.seconds, labels.timeFormat), Number(item.amount || 0)])
     billRow.getCell(5).numFmt = '0.00'
@@ -80,7 +80,7 @@ async function exportTimesheet(filePath, payload) {
 
   const details = workbook.addWorksheet(labels.detailsSheet || 'Entries')
   details.addRow([labels.date, labels.day, labels.task, labels.client, labels.project, labels.billable, labels.currencyCode, labels.currencySymbol, labels.rate, labels.hours, labels.amount, labels.notes])
-  styleHeader(details.getRow(1))
+  styleHeader(details.getRow(1), payload.headerColor)
   for (const row of rows) {
     const hours = Number(row.seconds || 0) / 3600
     details.addRow([row.date, row.day, row.task, row.client, row.project, row.billable ? labels.yes : labels.no, row.currency, row.currencySymbol, Number(row.rate || 0), durationValue(row.seconds, labels.timeFormat), row.billable ? Number((hours * Number(row.rate || 0)).toFixed(2)) : 0, row.note])

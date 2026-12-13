@@ -128,6 +128,8 @@
   "settings.timeFormatHint": "Choose how durations are displayed in the dashboard and time entry history.",
   "settings.decimalHours": "Decimal hours (2.50h)",
   "settings.hoursMinutesSeconds": "Hours, minutes and seconds (02:30:00)",
+  "settings.xlexportTheme": "Export theme color",
+  "settings.xlexportThemeHint": "Choose the color for the export excel file.",
   "settings.minimizeTray": "Minimize to tray",
   "settings.minimizeTrayHint": "Keep Timesheet Parrot running in the system tray when the window is closed.",
   "settings.startWindows": "Start with Windows",

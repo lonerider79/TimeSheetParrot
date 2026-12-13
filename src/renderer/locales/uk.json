@@ -128,6 +128,8 @@
   "settings.timeFormatHint": "Виберіть спосіб відображення тривалості на панелі огляду й в історії записів часу.",
   "settings.decimalHours": "Десяткові години (2,50 год)",
   "settings.hoursMinutesSeconds": "Години, хвилини й секунди (02:30:00)",
+  "settings.xlexportTheme": "Колір теми експорту",
+  "settings.xlexportThemeHint": "Виберіть колір для експортованого файлу Excel.",
   "settings.minimizeTray": "Згортати в системний трей",
   "settings.minimizeTrayHint": "Залишати Timesheet Parrot у системному треї після закриття вікна.",
   "settings.startWindows": "Запускати разом із Windows",

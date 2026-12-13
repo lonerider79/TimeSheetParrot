@@ -127,6 +127,8 @@
   "settings.timeFormatHint": "ഡാഷ്ബോർഡിലും സമയ എൻട്രി ചരിത്രത്തിലും ദൈർഘ്യം എങ്ങനെ കാണിക്കണമെന്ന് തിരഞ്ഞെടുക്കുക.",
   "settings.decimalHours": "ഡെസിമൽ മണിക്കൂർ (2.50h)",
   "settings.hoursMinutesSeconds": "മണിക്കൂർ, മിനിറ്റ്, സെക്കന്റ് (02:30:00)",
+  "settings.xlexportTheme": "എക്സ്പോർട്ട് തീമിന്റെ നിറം",
+  "settings.xlexportThemeHint": "എക്സ്പോർട്ട് ചെയ്യുന്ന Excel ഫയലിനുള്ള നിറം തിരഞ്ഞെടുക്കുക.",
   "settings.minimizeTray": "ട്രേയിലേക്ക് മിനിമൈസ് ചെയ്യുക",
   "settings.minimizeTrayHint": "വിൻഡോ അടയ്ക്കുമ്പോഴും സിസ്റ്റം ട്രേയിൽ Timesheet Parrot പ്രവർത്തിപ്പിക്കുക.",
   "settings.startWindows": "Windows-നൊപ്പം ആരംഭിക്കുക",
